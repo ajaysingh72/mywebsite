@@ -1,22 +1,22 @@
 {
   "files": {
-    "main.css": "/mywebsite/static/css/main.bb13cf93.css",
-    "main.js": "/mywebsite/static/js/main.d1520008.js",
+    "main.css": "/mywebsite/static/css/main.6aa755fd.css",
+    "main.js": "/mywebsite/static/js/main.796b513f.js",
     "static/js/453.5f064255.chunk.js": "/mywebsite/static/js/453.5f064255.chunk.js",
     "static/media/ajimg2.jpg": "/mywebsite/static/media/ajimg2.6d2087df7e75c657f068.jpg",
-    "static/media/city.jpg": "/mywebsite/static/media/city.52111e0a01023e10350f.jpg",
+    "static/media/softimg.jpg": "/mywebsite/static/media/softimg.70d92442d635eb70c706.jpg",
     "static/media/crop.jpg": "/mywebsite/static/media/crop.a813dd3d342bb76334ed.jpg",
     "static/media/ajimg1.jpg": "/mywebsite/static/media/ajimg1.09c73ec1696aae91f368.jpg",
     "static/media/movie.jpg": "/mywebsite/static/media/movie.579758ee0f6801154cdd.jpg",
     "static/media/trip.jpg": "/mywebsite/static/media/trip.51b4a4bd7f2cc1514cc7.jpg",
     "static/media/ecommerce.jpg": "/mywebsite/static/media/ecommerce.a073851bbdd8a51ed9d4.jpg",
     "index.html": "/mywebsite/index.html",
-    "main.bb13cf93.css.map": "/mywebsite/static/css/main.bb13cf93.css.map",
-    "main.d1520008.js.map": "/mywebsite/static/js/main.d1520008.js.map",
+    "main.6aa755fd.css.map": "/mywebsite/static/css/main.6aa755fd.css.map",
+    "main.796b513f.js.map": "/mywebsite/static/js/main.796b513f.js.map",
     "453.5f064255.chunk.js.map": "/mywebsite/static/js/453.5f064255.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.bb13cf93.css",
-    "static/js/main.d1520008.js"
+    "static/css/main.6aa755fd.css",
+    "static/js/main.796b513f.js"
   ]
 }
